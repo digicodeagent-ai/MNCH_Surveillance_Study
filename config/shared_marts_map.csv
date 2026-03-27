@@ -1,0 +1,4 @@
+shared_mart,gold_targets_used,purpose
+mnch_perinatal_mart,"gold_mnch_perinatal; gold_mnch_panel","Perinatal and birth outcome analyses with delivery-aligned exposure windows and event-level escalation where needed."
+mnch_mortality_mart,"gold_mnch_mortality; gold_mnch_panel","Child mortality analyses with acute exposure contrasts and municipality-time controls."
+mnch_child_admission_mart,"gold_mnch_panel; gold_mnch_mortality","Child admission analyses with acute exposure contrasts and public-system denominator logic."

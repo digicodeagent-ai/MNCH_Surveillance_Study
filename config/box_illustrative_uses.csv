@@ -1,0 +1,6 @@
+signal_tier,outcome,why_it_matters_operationally,minimum_use,display_order
+Principal,Preterm birth,"clearest near-delivery perinatal sentinel under the final hierarchy","use for frontline perinatal monitoring during hot periods and for escalation of late-pregnancy counselling, hydration, cooling capacity, and referral readiness",1
+Principal,Low birth weight below 2500 g,"stable complementary birth-outcome signal in the current archive","use to monitor perinatal stress during hot periods and to reinforce newborn care readiness, including thermoregulation and feeding support",2
+Supportive,Under-five mortality,"broad severity endpoint that remained directionally informative","use for escalation and interpretation, especially when hot periods coincide with unusual child deaths",3
+Supportive,Mortality at ages 1-4 years,"age-specific reinforcement of child severity patterns","use to sharpen child-health review when paediatric risk appears concentrated beyond the neonatal period",4
+Supportive,Child diarrhoea or gastrointestinal admission,"operational paediatric morbidity signal linked to heat-responsive service demand","use to reinforce paediatric preparedness, hydration messaging, and enteric-illness monitoring",5

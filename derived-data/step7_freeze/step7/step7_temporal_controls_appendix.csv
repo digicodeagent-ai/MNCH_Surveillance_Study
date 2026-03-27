@@ -1,0 +1,8 @@
+analysis_unit_id,data_source,selected_exposure_family_name,preferred_lag_or_window,primary_temporal_controls,robustness_temporal_controls
+neonatal_death_count,gold_mnch_mortality,Approximate heat index,lag0,"calendar_year,calendar_month,day_of_week","calendar_year,epidemiologic_week"
+gestational_days_lost_below_37_weeks,silver_sinasc_event,Approximate heat index,0_6,"calendar_year,delivery_month,conception_month",
+low_birth_weight_lt2500_count,silver_sinasc_event,Approximate heat index,0_6,"calendar_year,delivery_month,conception_month",
+preterm_birth_count,silver_sinasc_event,Approximate heat index,0_6,"calendar_year,delivery_month,conception_month",
+stillbirth_primary_gte28_count,silver_stillbirth_individual,Maximum daily temperature,0_6,"calendar_year,event_month",
+stillbirth_sensitivity_gte22_count,silver_stillbirth_individual,Approximate heat index,0_6,"calendar_year,event_month",
+very_preterm_birth_count,silver_sinasc_event,Approximate heat index,0_6,"calendar_year,delivery_month,conception_month",

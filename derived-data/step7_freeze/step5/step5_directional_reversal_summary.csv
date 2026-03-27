@@ -1,0 +1,19 @@
+analysis_unit_id,selected_exposure_family,preferred_window,full_sample_significant,reversal_modifiers,has_significant_reversal,significant_reversal_classifiers,all_reversal_classifiers,reversal_row_count
+antepartum_haemorrhage_admission_count,Tmax,0-6,no,"Coastal status, Gini, HDI, Altitude, Urbanization",yes,Gini: middle; HDI: high,Coastal status: inland; Gini: middle; HDI: low; HDI: high; Altitude: middle; Altitude: high; Urbanization: low; Urbanization: middle,8
+child_acute_respiratory_admission_count,Heat index,lag 0,no,"Gini, HDI, Altitude, Urbanization",no,,Gini: high; HDI: low; Altitude: middle; Urbanization: low,4
+child_asthma_wheeze_admission_count,Heat index,lag 0,no,Coastal status,no,,Coastal status: coastal,1
+child_diarrhea_gi_admission_count,Heat index,lag 0,no,"Gini, HDI, Altitude, Urbanization",no,,Gini: middle; HDI: high; Altitude: high; Urbanization: high,4
+child_indirect_heat_hospitalization_count,Heat index,lag 0,no,"Coastal status, HDI, Altitude, Urbanization",no,,Coastal status: coastal; HDI: low; Altitude: high; Urbanization: low,4
+gestational_days_lost_below_37_weeks,Heat index,0-6,no,"Gini, HDI, Altitude, Urbanization",no,,Gini: low; Gini: high; HDI: middle; Altitude: high; Urbanization: middle,5
+gestational_diabetes_admission_count,Heat index,0-6,yes,"Coastal status, Altitude, Urbanization",no,,Coastal status: inland; Altitude: high; Urbanization: middle,3
+hypertensive_disorder_of_pregnancy_count,Heat index,0-6,yes,"Gini, HDI",yes,Gini: low; HDI: middle,Gini: low; HDI: middle,2
+infant_death_count,Heat index,lag 0,yes,"Coastal status, Gini, HDI, Altitude, Urbanization",no,,Coastal status: inland; Gini: low; Gini: middle; HDI: low; HDI: middle; Altitude: middle; Altitude: high; Urbanization: low; Urbanization: middle,9
+low_birth_weight_lt2500_count,Heat index,0-6,no,Coastal status,no,,Coastal status: coastal,1
+obstetric_admission_count,Heat index,0-6,yes,"Coastal status, Gini, HDI, Altitude, Urbanization",yes,Gini: high; HDI: low; Altitude: middle; Urbanization: middle,Coastal status: inland; Gini: high; HDI: low; Altitude: middle; Altitude: high; Urbanization: middle,6
+prenatal_eight_plus_visit_count,Heat index,0-6,no,"Coastal status, Gini, HDI, Altitude, Urbanization",no,,Coastal status: coastal; Gini: high; HDI: low; Altitude: low; Urbanization: low,5
+preterm_birth_count,Heat index,0-6,no,Coastal status,no,,Coastal status: coastal,1
+preterm_labor_admission_count,Tmax,0-6,yes,"Coastal status, Gini, HDI, Altitude, Urbanization",no,,Coastal status: inland; Gini: low; Gini: high; HDI: low; Altitude: high; Urbanization: low; Urbanization: middle,7
+preterm_low_birth_weight_count,Heat index,0-6,no,Coastal status,no,,Coastal status: coastal,1
+severe_hypertensive_disorder_of_pregnancy_count,Heat index,0-6,yes,"Gini, HDI, Altitude, Urbanization",yes,Gini: high; HDI: middle; Altitude: low,Gini: high; HDI: middle; Altitude: low; Urbanization: middle,4
+stillbirth_primary_gte28_count,Tmax,0-6,no,"Coastal status, Gini, HDI, Altitude, Urbanization",no,,Coastal status: inland; Gini: low; Gini: middle; HDI: middle; HDI: high; Altitude: middle; Altitude: high; Urbanization: middle; Urbanization: high,9
+stillbirth_sensitivity_gte22_count,Heat index,0-6,no,"Coastal status, Gini, HDI, Altitude, Urbanization",no,,Coastal status: inland; Gini: low; Gini: middle; HDI: middle; HDI: high; Altitude: middle; Altitude: high; Urbanization: middle; Urbanization: high,9

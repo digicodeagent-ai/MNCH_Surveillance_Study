@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "MNCH Surveillance Study"
+message: "If you use this repository, please cite the software release and the associated surveillance paper."
+type: software
+authors:
+  - name: "MNCH Surveillance Study Working Group"
+repository-code: "https://github.com/digicodeagent-ai/MNCH_Surveillance_Study"
+license: "MIT"
+version: "0.1.0"
+date-released: 2026-03-26
+abstract: "Public R-first reproducibility repository for the Brazil 2020-2024 maternal, newborn, and child heat-health surveillance study. The release documents raw-to-gold lineage, the official step0-step7 analytical flow, and the selected frozen outputs required to regenerate publication tables."

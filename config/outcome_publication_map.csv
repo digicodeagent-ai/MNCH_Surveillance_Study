@@ -1,0 +1,26 @@
+analysis_unit_id,manuscript_label,domain,retained_exposure_phrase,stage_group,main_table_bucket,display_order
+preterm_birth_count,Preterm birth,Perinatal and Birth,"Approximate heat index, days 0-6 before delivery; highest vs lowest fifth within municipality-year",retained,principal,1
+low_birth_weight_lt2500_count,Low birth weight below 2500 g,Perinatal and Birth,"Approximate heat index, days 0-6 before delivery; highest vs lowest fifth within municipality-year",retained,principal,2
+under_five_death_count,Under-five mortality,Child Mortality,"Approximate heat index, lag0; 95th percentile vs 40th-60th percentile within municipality-year",retained,non_principal,3
+child_death_age_one_to_four_count,Deaths at ages 1-4 years,Child Mortality,"Approximate heat index, lag0; 95th percentile vs 40th-60th percentile within municipality-year",retained,non_principal,4
+child_diarrhea_gi_admission_count,Child diarrhoea or GI admission,Child Hospitalization,"Approximate heat index, lag0; 95th percentile vs 40th-60th percentile within municipality-year",retained,non_principal,5
+child_dehydration_admission_count,Child dehydration admission,Child Hospitalization,"Approximate heat index, lag0; 95th percentile vs 40th-60th percentile within municipality-year",retained,non_principal,6
+infant_death_count,Infant mortality,Child Mortality,"Approximate heat index, lag0; 95th percentile vs 40th-60th percentile within municipality-year",retained,non_principal,7
+neonatal_death_count,Neonatal mortality,Child Mortality,"Approximate heat index, lag0; 95th percentile vs 40th-60th percentile within municipality-year",retained,non_principal,8
+very_preterm_birth_count,Very preterm birth,Perinatal and Birth,"Approximate heat index, days 0-6 before delivery; highest vs lowest fifth within municipality-year",retained,non_principal,9
+antepartum_haemorrhage_admission_count,Antepartum haemorrhage admission,Maternal,"Maximum daily temperature, days 0-6 before delivery",maternal_stillbirth,transparent,10
+gestational_diabetes_admission_count,Gestational diabetes admission,Maternal,"Approximate heat index, days 0-6 before delivery",maternal_stillbirth,transparent,11
+hypertensive_disorder_of_pregnancy_count,Hypertensive disorder of pregnancy,Maternal,"Approximate heat index, days 0-6 before delivery",maternal_stillbirth,transparent,12
+obstetric_admission_count,Obstetric admission,Maternal,"Approximate heat index, days 0-6 before delivery",maternal_stillbirth,transparent,13
+preterm_labor_admission_count,Preterm labor admission,Maternal,"Maximum daily temperature, days 0-6 before delivery",maternal_stillbirth,transparent,14
+severe_hypertensive_disorder_of_pregnancy_count,Severe hypertensive disorder of pregnancy,Maternal,"Approximate heat index, days 0-6 before delivery",maternal_stillbirth,transparent,15
+stillbirth_primary_gte28_count,Stillbirth primary >=28 weeks,Perinatal and Birth,"Maximum daily temperature, days 0-6 before delivery",maternal_stillbirth,transparent,16
+stillbirth_sensitivity_gte22_count,Stillbirth sensitivity >=22 weeks,Perinatal and Birth,"Approximate heat index, days 0-6 before delivery",maternal_stillbirth,transparent,17
+child_acute_respiratory_admission_count,Child acute respiratory admission,Child Hospitalization,"Approximate heat index, lag0",screened_not_retained,screened,18
+child_asthma_wheeze_admission_count,Child asthma or wheeze admission,Child Hospitalization,"Approximate heat index, lag0",screened_not_retained,screened,19
+child_direct_heat_hospitalization_count,Child direct-heat hospitalisation,Child Hospitalization,"Approximate heat index, lag0",screened_not_retained,screened,20
+child_indirect_heat_hospitalization_count,Child indirect-heat hospitalisation,Child Hospitalization,"Approximate heat index, lag0",screened_not_retained,screened,21
+postneonatal_death_count,Postneonatal death,Child Mortality,"Approximate heat index, lag0",screened_not_retained,screened,22
+prenatal_eight_plus_visit_count,Prenatal eight-plus visits,Perinatal and Birth,"Approximate heat index, days 0-6 before delivery",screened_not_retained,screened,23
+preterm_low_birth_weight_count,Preterm plus low birth weight,Perinatal and Birth,"Approximate heat index, days 0-6 before delivery",screened_not_retained,screened,24
+gestational_days_lost_below_37_weeks,Gestational days lost below 37 weeks,Perinatal and Birth,"Approximate heat index, days 0-6 before delivery",screened_not_retained,screened,25

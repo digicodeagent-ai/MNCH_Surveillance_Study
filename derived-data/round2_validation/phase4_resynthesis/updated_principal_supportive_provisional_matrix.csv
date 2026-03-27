@@ -1,0 +1,10 @@
+analysis_unit_id,principal_flag,supportive_flag,provisional_flag
+child_dehydration_admission_count,False,False,True
+preterm_birth_count,True,False,False
+under_five_death_count,False,True,False
+child_death_age_one_to_four_count,False,True,False
+child_diarrhea_gi_admission_count,False,True,False
+infant_death_count,False,False,True
+low_birth_weight_lt2500_count,True,False,False
+neonatal_death_count,False,False,True
+very_preterm_birth_count,False,False,True

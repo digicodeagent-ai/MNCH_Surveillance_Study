@@ -1,0 +1,5 @@
+group_id,group_label,headline_analysis_unit_id,headline_public_label,selected_exposure_family_id,selected_exposure_family_name,preferred_lag_or_window,estimate,p_value,signed_excess,headline_selected_flag,headline_missing_flag
+maternal,Maternal,,,,,,,,,False,True
+perinatal_nascimento,Perinatal and Birth,preterm_birth_count,Preterm birth count,family_4_heat_index_parallel,Approximate heat index,0_6,1.020520296884767,2.0801383347744874e-15,6088.46514233599,True,False
+mortalidade_infantil,Child Mortality,under_five_death_count,Under-five death count,family_4_heat_index_parallel,Approximate heat index,lag0,1.9328733369126176,1e-300,4733.206589581943,True,False
+hospitalizacao_infantil,Child Hospitalization,child_dehydration_admission_count,Child dehydration admission count,family_4_heat_index_parallel,Approximate heat index,lag0,3.5547038305991085,1e-300,707.1836893049519,True,False

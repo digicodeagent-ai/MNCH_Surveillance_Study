@@ -1,0 +1,13 @@
+classification_family,classification_code,display_text
+phase1,principal,preserved direction with compatibility
+phase1,supportive,preserved direction without broad compatibility
+phase1,provisional,direction reversal or material conflict
+phase2,supports_retained_simple_signal,simple retained signal supported
+phase2,refines_retained_signal,retained signal refined rather than contradicted
+phase2,na,Not applicable
+phase3,partial_concordance,partial concordance
+phase3,discordant,discordant
+phase3,na,Not applicable
+final_role,principal,Principal
+final_role,supportive,Supportive
+final_role,provisional,Provisional

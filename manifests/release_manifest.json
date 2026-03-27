@@ -1,0 +1,26 @@
+{
+  "repo_name": "MNCH_Surveillance_Study",
+  "release_tag": "unreleased-local-build",
+  "commit_hash": "uncommitted-local-build",
+  "freeze_date": "2026-03-26",
+  "environment_files": 
+  [
+      "env/session_info.txt",
+      "env/package_manifest.csv"
+  ],
+  "table_inventory": 
+  [
+      "tables/main_table_1_principal_outcomes.csv",
+      "tables/main_table_2_supportive_and_provisional_outcomes.csv",
+      "tables/main_table_3_macroregional_principal_outcomes.csv",
+      "tables/main_box_1_minimum_surveillance_uses.csv",
+      "tables/S01_stage_progression_summary.csv",
+      "tables/S02_2024_data_source_validation.csv",
+      "tables/S03_final_reporting_hierarchy.csv",
+      "tables/S04_maternal_and_stillbirth_transparency.csv",
+      "tables/S05_additional_screened_not_retained.csv",
+      "tables/S06_retained_national_outcomes.csv",
+      "tables/S07_macroregional_principal_outcomes.csv",
+      "tables/S08_round2_validation_summary.csv"
+  ]
+}
